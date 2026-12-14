@@ -1,0 +1,8 @@
+# Salesforce
+.sfdx/
+.sf/
+.localdevserver/
+.vscode/
+*.log
+node_modules/
+.DS_Store
